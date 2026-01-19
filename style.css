@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Trade+Winds&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Trade Winds", system-ui;
+}
+.container-box{
+     height: 100vh;
+     width: 100vw;
+     background-image: url(captain.jpg);
+     background-size: cover;
+     /* display: flex; */ 
+     
+}
+
+.name h1{
+    color: #b31616;
+    /* display: flex; */
+    position: relative;
+    top: 5px;
+    left: 10px;
+    letter-spacing: 3px;
+    text-shadow: 0 4px 14px rgb(26, 4, 4);
+
+
+}
+
+.box{
+    height: 300px;
+    width: 600px;
+    background-image:url(Avenger_Wallpaper.jpg);
+    background-size: cover;
+    position: relative;
+    top: 100px;
+    left: 100px;
+    border-radius: 20px;
+    box-shadow: 0 1px 30px white;
+}
+
+.red-out{
+    height: 200px;
+    width: 200px;
+    background-color: #b31616;
+    border-radius: 50%;
+    position: relative;
+    top: 200px;
+    left: 200px;
+    box-shadow:0 1px 27px white;
+    border: 3px rgb(85, 8, 8);
+    
+}
+.white{
+    height: 160px;
+    width: 160px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 50%;
+    position: relative;
+    top: 20px;
+    left: 20px;
+    box-shadow: 0 1px 20px;
+}
+.red-in{
+    height: 120px;
+    width: 120px;
+    background-color: #b31616;
+    border-radius: 50%;
+    position: relative;
+    top: 20px;
+    left: 20px;
+    box-shadow: 0 1px 20px black;
+}
+.blue{
+    height: 80px;
+    width: 80px;
+    background-color: hsl(234, 78%, 39%);
+    border-radius: 50%;
+    position: relative;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     box-shadow: 0 1px 20px black;
+}
+.star {
+  color: rgb(247, 245, 235); 
+  font-size: 80px; 
+  /* position: relative;  */
+  text-shadow: 0 1px 20px black;
+}
+.text{
+    position: relative;
+    top: 220px;
+    width: 800px; 
+
+  
+}
+h2{
+    color: rgb(255, 255, 255);
+    position: relative;
+    left: 315px;
+}
+p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+    text-align: center;
+    position: relative;
+    
+}
+.social-media p{
+    color: rgb(0, 0, 255);
+    margin-top: 30px;
+
+}
+.buttons{
+
+    display: flex;
+    gap: 50px;
+    margin-top:30px ;
+    align-items: center;
+    justify-content: center;
+    background-color: #460404;
+    border-radius:  0 20px;
+}
+.facebook img{
+    transition: 0.3s; 
+}
+.facebook img:hover{
+    transform: scale(1.10);
+    filter: drop-shadow(0 5px 10px rgba(255, 255, 255, 0.781));
+}
+.insta img{
+    transition: 0.3s;
+}
+.insta img:hover{
+    transform: scale(1.10);
+    filter: drop-shadow(0 5px 10px rgba(255, 255, 255, 0.781));
+}
+.youtube img{
+    transition: 0.3s;
+}
+.youtube img:hover{
+    transform: scale(1.10);
+    filter: drop-shadow(0 5px 10px rgba(255, 255, 255, 0.781));
+}
+.web img{
+    transition: 0.3s;
+}
+.web img:hover{
+    transform: scale(1.10);
+    filter: drop-shadow(0 5px 10px rgba(255, 255, 255, 0.781));
+}
